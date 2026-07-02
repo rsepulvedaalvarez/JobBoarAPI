@@ -1,0 +1,90 @@
+Diseña el Prompt Correcto
+
+Ejercicio 1 — Elegir la estrategia correcta
+
+Objetivo: decidir qué técnica de prompting usar.
+
+Diseña un prompt para resolver cada caso y justifica por qué usarías Zero-Shot, Few-Shot, Chain-of-Thought, Role/Persona o Structured Output.
+
+Casos:
+
+Caso A
+
+Necesitas pedirle al modelo que proponga qué campos de esta API externa deberían mapearse a tu entidad candidate.
+
+Pregunta:
+¿Qué estrategia usarías y diseña el prompt?
+
+⸻
+
+Caso B
+
+Quieres que el modelo razone todas las validaciones antes de permitir:
+
+POST /applications
+
+Pregunta:
+¿Qué estrategia usarías y diseña el prompt?
+
+⸻
+
+Caso C
+
+Necesitas que el modelo devuelva una respuesta consumible por código:
+
+{
+ "can_apply": true,
+ "error_code": null
+}
+
+Pregunta:
+¿Qué estrategia usarías y diseña el prompt?
+
+⸻
+
+Ejercicio 2 — Mejorar un prompt malo
+
+Objetivo: refactorizar prompts.
+
+Este prompt es débil:
+
+Ayúdame con mi endpoint de applications.
+
+Conviértelo en 3 versiones:
+	•	una usando Few-Shot
+	•	una usando Chain-of-Thought
+	•	una usando Role / Persona
+
+Explica cuál produciría mejor resultado y por qué.
+
+⸻
+
+Ejercicio 3 — Comparar estrategias (experimento)
+
+Objetivo: probar que una misma tarea cambia según la técnica.
+
+Usa este problema:
+
+Diseña validaciones para PATCH /applications/{id}/status
+
+Escríbelo tres veces:
+	1.	como Zero-Shot
+	2.	como Chain-of-Thought
+	3.	como Role/Persona
+
+Luego compara:
+	•	profundidad de respuesta
+	•	precisión
+	•	estructura
+	•	qué estrategia fue mejor para este caso y por qué
+
+⸻
+
+Entregable
+
+Para cada ejercicio entregar:
+	•	Prompt diseñado
+	•	Estrategia elegida
+	•	Justificación (2–3 líneas)
+	•	Resultado esperado
+	•	Total de tokens de entrada y salida

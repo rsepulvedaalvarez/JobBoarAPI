@@ -1,0 +1,31 @@
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: job_board_db
+    environment:
+      POSTGRES_USER: job_user
+      POSTGRES_PASSWORD: job_password
+      POSTGRES_DB: job_board
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./scripts/init.sql:/docker-entrypoint-initdb.d/01-init.sql
+      - ./scripts/dummy_data.sql:/docker-entrypoint-initdb.d/02-dummy.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U job_user -d job_board"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - job_board_network
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  job_board_network:
+    driver: bridge

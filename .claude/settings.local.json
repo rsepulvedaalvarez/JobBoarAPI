@@ -1,0 +1,21 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(docker logs *)",
+            "Bash(docker exec *)",
+            "WebFetch(domain:github.com)",
+            "WebFetch(domain:stackoverflow.com)",
+            "WebFetch(domain:docs.docker.com)",
+            "WebFetch(domain:postgresql.org)",
+            "WebFetch(domain:php.net)",
+            "WebFetch(domain:laravel.com)",
+            "WebFetch(domain:vuejs.org)",
+            "WebFetch(domain:packagist.org)",
+            "WebFetch(domain:npmjs.com)",
+            "WebFetch(domain:vite.dev)",
+            "WebFetch(domain:docs.anthropic.com)",
+            "WebFetch(domain:code.claude.com)",
+            "WebSearch"
+        ]
+    }
+}

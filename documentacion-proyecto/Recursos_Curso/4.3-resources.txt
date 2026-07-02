@@ -1,0 +1,45 @@
+# CLAUDE.md — [NOMBRE DEL PROYECTO]
+
+## Proyecto
+[Describe tu proyecto en máximo 2 líneas.]
+[¿Dónde viven los datos externos? ¿Qué nunca se almacena localmente?]
+
+---
+
+## Documentos del proyecto
+Lee solo el documento relevante a la tarea actual, la cual se te indicará en cada prompt.
+Cada feature se incluirá en docs/tickets/{feature}, por ejemplo:
+docs/tickets/[FEAT-001].md
+docs/tickets/[FEAT-002].md
+Existen archivos específicos de la arquitectura del proyecto en docs/, los cuales
+te indicaré cuándo leer en caso de ser relevantes.
+
+---
+
+## Stack
+- **Base de datos:** [PostgreSQL / MySQL / MongoDB / otro]
+- **Schema:** solo en `[ruta donde vive el schema]` — el ORM nunca modifica DDL
+- **Servicio externo:** `[URL del servicio externo]` (solo lectura)
+- **Lenguaje/framework:** [Java + Spring Boot / Node + Express / Python + FastAPI / otro]
+
+---
+
+## Reglas de negocio — siempre vigentes
+
+| Regla | Descripción |
+|-------|-------------|
+| RN-001 | [Primera regla de negocio de tu proyecto] |
+| RN-002 | [Segunda regla de negocio de tu proyecto] |
+| RN-003 | [Tercera regla de negocio de tu proyecto] |
+| RN-004 | [Cuarta regla de negocio de tu proyecto] |
+| RN-005 | [Quinta regla de negocio de tu proyecto] |
+
+Toda regla de negocio vive en la capa de servicio. Nunca en controladores ni repositorios.
+
+---
+
+## Prohibiciones
+- No agregar campos que no estén en el archivo docs/[NOMBRE-DEL-PRD].md
+- No crear endpoints fuera de los definidos en cada FEAT
+- No usar `[configuración DDL automática de tu ORM]` — el schema es inmutable desde código
+- No ignorar [LA REGLA MÁS CRÍTICA DE TU PROYECTO]

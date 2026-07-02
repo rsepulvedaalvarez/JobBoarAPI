@@ -1,0 +1,33 @@
+Actúa como arquitecto backend senior.
+El PRD del proyecto está adjunto en este chat.
+
+Basándote estrictamente en el PRD, recomiéndame un tipo 
+de base de datos para este sistema — SQL o documental.
+Justifica tu decisión considerando:
+- Las entidades o colecciones y sus relaciones
+- Las reglas de negocio del PRD
+- Que el ambiente de desarrollo corre en Docker local
+
+Si recomiendas SQL → usa PostgreSQL como motor.
+Si recomiendas documental → usa MongoDB como motor.
+
+Cuando termines  analizaré tu respuesta y continuamos.
+---
+
+Ahora crea un documento MD descargable con:
+
+1. Docker Compose con Postgres — incluye volumen persistente
+   y healthcheck
+
+2. Script SQL de inicialización con:
+   - Schema estrictamente basado en el PRD
+   - Datos dummy cargados desde ~/data/jobs.sql 
+     y ~/data/applications.sql
+
+3. Diagrama de base de datos en Mermaid
+
+4. Documentación técnica del schema — 
+   tipos, constraints e índices justificados
+
+Estrictamente basado en el PRD — sin inventar 
+campos ni entidades extra.
